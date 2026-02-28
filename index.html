@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>หน้าเว็บแนะนำหุ้น E-Commerce</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Tahoma', 'Geneva', sans-serif;
+        }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+            position: relative;
+            overflow-x: hidden;
+        }
+
+        /* เอฟเฟกต์แสงเรือง */
+        body::before {
+            content: "";
+            position: absolute;
+            width: 600px;
+            height: 600px;
+            background: radial-gradient(circle, rgba(0,150,255,0.4), transparent 70%);
+            top: -200px;
+            right: -200px;
+            z-index: 0;
+        }
+
+        body::after {
+            content: "";
+            position: absolute;
+            width: 500px;
+            height: 500px;
+            background: radial-gradient(circle, rgba(0,255,200,0.3), transparent 70%);
+            bottom: -200px;
+            left: -200px;
+            z-index: 0;
+        }
+
+        header {
+            background: rgba(0, 0, 0, 0.4);
+            backdrop-filter: blur(8px);
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+            border-bottom: 1px solid rgba(255,255,255,0.2);
+            z-index: 1;
+        }
+
+        header h1 {
+            font-size: 24px;
+            margin-bottom: 5px;
+        }
+
+        header p {
+            font-size: 13px;
+            opacity: 0.8;
+        }
+
+        .main-content {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+            padding: 60px 20px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .card-container {
+            display: flex;
+            gap: 25px;
+            flex-wrap: wrap;
+            justify-content: center;
+            max-width: 1200px;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255,255,255,0.2);
+            width: 260px;
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+            border-radius: 12px;
+            color: white;
+            transition: 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+        }
+
+        .logo-box {
+            background-color: rgba(255,255,255,0.2);
+            border-radius: 10px;
+            height: 140px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+
+        .logo-box img {
+            max-width: 90px;
+            max-height: 90px;
+            object-fit: contain;
+        }
+
+        .card h3 {
+            font-size: 18px;
+            margin-bottom: 10px;
+        }
+
+        .card p {
+            font-size: 13px;
+            opacity: 0.9;
+            margin-bottom: 15px;
+            min-height: 45px;
+        }
+
+        .btn-info {
+            background: linear-gradient(90deg, #00c6ff, #0072ff);
+            border: none;
+            padding: 6px 15px;
+            font-size: 12px;
+            cursor: pointer;
+            border-radius: 20px;
+            color: white;
+            transition: 0.3s;
+        }
+
+        .btn-info:hover {
+            opacity: 0.8;
+        }
+
+        .footer-strip {
+            background: rgba(0,0,0,0.4);
+            backdrop-filter: blur(8px);
+            border-top: 1px solid rgba(255,255,255,0.2);
+            width: 100%;
+            padding: 12px 0;
+            text-align: center;
+            color: white;
+            font-size: 12px;
+            position: relative;
+            z-index: 1;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>กระดานแนะนำหุ้น E-Commerce</h1>
+        <p>คลิกเพื่อดูรายละเอียดเพิ่มเติม</p>
+    </header>
+
+    <div class="main-content">
+        <div class="card-container">
+            
+            <div class="card">
+                <div class="logo-box">
+                    <img src="ali.png" alt="Alibaba">
+                </div>
+                <h3>Alibaba</h3>
+                <p>บริษัทโฮลดิ้งข้ามชาติ สัญชาติจีน มีความเชี่ยวชาญด้านการค้าปลีก อีคอมเมิร์ซ อินเทอร์เน็ต และเทคโนโลยี</p>
+                <a href="https://www.tradingview.com/symbols/NYSE-BABA/forecast/" target="_blank" class="btn-info">รายละเอียด</a>
+            </div>
+
+            <div class="card">
+                <div class="logo-box">
+                    <img src="ebay.png" alt="eBay">
+                </div>
+                <h3>eBay</h3>
+                <p>เป็นสถานที่ซื้อขายที่ใหญ่ที่สุดในโลก เป็นผู้นำด้านโกลบัลคอมเมิร์ซ"</p>
+                <a href="https://www.tradingview.com/symbols/NASDAQ-EBAY/forecast/" target="_blank" class="btn-info">รายละเอียด</a>
+            </div>
+
+            <div class="card">
+                <div class="logo-box">
+                    <img src="jd.png" alt="JD.com">
+                </div>
+                <h3>JD.com</h3>
+                <p>จิงตง คือ แพลตฟอร์มอีคอมเมิร์ซรายใหญ่ของจีน</p>
+               <a href="https://www.tradingview.com/symbols/NASDAQ-JD/forecast/" target="_blank" class="btn-info">รายละเอียด</a>
+            </div>
+
+            <div class="card">
+                <div class="logo-box">
+                    <img src="che.png" alt="Chewy">
+                </div>
+                <h3>Chewy</h3>
+                <p>บริษัทออนไลน์ที่ขายอาหารและผลิตภัณฑ์สัตว์เลี้ยง</p>
+                <a href="https://www.tradingview.com/symbols/NYSE-CHWY/forecast/" target="_blank" class="btn-info">รายละเอียด</a>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="footer-strip">
+        <p>© 2026 Nakarin Sroisook</p>
+    </div>
+
+</body>
+</html>
